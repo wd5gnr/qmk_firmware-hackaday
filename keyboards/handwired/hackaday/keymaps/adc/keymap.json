@@ -1,0 +1,10 @@
+{
+    "config": {
+        "features": {
+            "console": false
+        },
+        "tapping": {
+            "term": 500
+        }
+    }
+}

@@ -1,0 +1,2 @@
+HAPTIC_ENABLE = no
+HAPTIC_DRIVER = solenoid
