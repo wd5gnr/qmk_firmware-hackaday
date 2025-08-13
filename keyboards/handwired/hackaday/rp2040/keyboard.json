@@ -1,9 +1,7 @@
 {
-    "keyboard_name": "RP2040_Plus_Pad",
     "processor": "RP2040",
     "bootloader": "rp2040",
-
- 
+    "usb": { "vid": "0xFEED", "pid": "0x4AC3", "device_version": "0.0.1" },
     "matrix_pins": {
         "direct": [
             ["GP15", "GP17", "GP19", "GP21", "NO_PIN"],
@@ -13,13 +11,14 @@
     "features": {
         "mousekey": true,
         "extrakey": true,
-        "nkro": false, 
-        "bootmagic": false
+        "nkro": false,
+        "bootmagic": false,
+        "console": true
     },
     "layouts": {
         "LAYOUT": {
             "layout": [
-                { "label":"K00", "matrix": [0, 0], "x": 0, "y": 0 },
+                { "label": "K00", "matrix": [0, 0], "x": 0, "y": 0 },
                 { "label": "K01", "matrix": [0, 1], "x": 1, "y": 0 },
                 { "label": "K02", "matrix": [0, 2], "x": 2, "y": 0 },
                 { "label": "K03", "matrix": [0, 3], "x": 3, "y": 0 },

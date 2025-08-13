@@ -1,17 +1,5 @@
 {
+    "keyboard_name": "RP2040_Plus_Pad",
     "manufacturer": "Hackaday",
-    "maintainer": "wd5gnr",
-    "usb": {
-        "vid": "0xFEED",
-        "pid": "0x4AC3",
-        "device_version": "0.0.1"
-    },
-    "diode_direction": "COL2ROW",
-    "qmk": {
-        "locking": {
-            "enabled": true,
-            "resync": true
-        }
-    }
-
+    "maintainer": "wd5gnr"
 }
