@@ -1,12 +1,10 @@
-# Raspberry Pi 2040 onekey (FIXME)
+# Raspberry Pi 2040 
+Simple QMK demo with simple hardware
 
-To trigger keypress, short together pins *GP4* and *GP5*.
-
-Double-tap reset to enter bootloader mode. Copy the built uf2 file to the device by dragging the file to the new USB disk.
+Al Williams (Hackaday)
 
 ## Supported Hardware
 
-* Raspberry Pi Pico
-* SparkFun Pro Micro - RP2040
-* Adafruit KB2040 - RP2040 Kee Boar
-* ...and many more RP2040 based development boards
+* Raspberry Pi Pico or Pi Pico Plus
+* Waveshare 1.3 LCD for Pi Pico (LCD not used)
+* See config.h if you want to port (shouldn't need the LCD and other items)

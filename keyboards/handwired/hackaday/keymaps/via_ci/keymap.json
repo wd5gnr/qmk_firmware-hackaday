@@ -1,7 +1,7 @@
 {
     "config": {
         "features": {
-            "via": true
+            "via": false
         }
     }
 }
