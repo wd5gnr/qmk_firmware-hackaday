@@ -22,12 +22,25 @@
 #define LCD_RST_PIN GP12
 #define LCD_DC_PIN GP8
 #define LCD_CS_PIN GP9
+#define LCD_BLK_PIN GP13  // backlight control pin, or NO_PIN
+#define LCD_WAIT_TIME 150
+#define LCD_ROTATION QP_ROTATION_0
+#define LCD_OFFSET_X 0
+#define LCD_OFFSET_Y 0
+#define LCD_WIDTH 240  
+#define LCD_HEIGHT 240 
+#define ST7789        
+#define QUANTUM_PAINTER_SUPPORTS_NATIVE_COLORS TRUE
+// Timeout configuration, default 30000 (30 sec). 0 = No timeout. Beware of image retention.
+#define QUANTUM_PAINTER_DISPLAY_TIMEOUT 0
 
 /* SPI pins */
-#define SPI_DRIVER SPID0
+#define SPI_DRIVER SPID1
+#define SPI_MODE 3
+#define LCD_SPI_DIVISOR 6
 #define SPI_SCK_PIN GP10
 #define SPI_MOSI_PIN GP11
-//#define SPI_MISO_PIN GP20
+#define SPI_MISO_PIN NO_PIN  // not used
 
 #define MOUSEKEY_DELAY 0
 #define MOUSEKEY_INTERVAL 16 // ~60 Hz
@@ -37,4 +50,5 @@
 #define MOUSEKEY_WHEEL_TIME_TO_MAX 200
 
 #define USER_LED GP25
+
 

@@ -13,8 +13,8 @@
         "extrakey": true,
         "nkro": false,
         "bootmagic": false,
-        "console": true
-        
+        "console": true,
+        "quantum_painter": true
     },
     "layouts": {
         "LAYOUT": {
